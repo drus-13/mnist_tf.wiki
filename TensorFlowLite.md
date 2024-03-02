@@ -6,7 +6,7 @@ TensorFlow Lite предоставляет ряд инструментов дл�
 
 Мы будем использовать **TFLite C++ API** для удобства, поскольку обучение модели и взаимодействие с `BOINC API` происходит на языке C++. 
 
-Для того, чтобы использовать **TFLite C++ API** в своем вычислительном приложении, необходимо собрать динамическую библиотеку из `source` кода  TensorFlow.
+Для того, чтобы использовать **TFLite C++ API** в своем вычислительном приложении, необходимо собрать динамическую библиотеку из `source` кода TensorFlow.
 
 В первую очередь нам понадобится клонировать репозиторий:
 ```
@@ -46,7 +46,7 @@ Found possible Python library paths:
   /Library/Python/3.9/site-packages
 Please input the desired Python library path to use.  Default is [/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/site-packages]
 ```
-Я нажимаю `Enter`, чтобы использовать стандартные пакеты сайта, которые содержат необходимые библиотеки для сборки TF.
+Нажмите `Enter`, чтобы использовать стандартные пакеты сайта, которые содержат необходимые библиотеки для сборки TF.
 
 Дальше,
 ```
