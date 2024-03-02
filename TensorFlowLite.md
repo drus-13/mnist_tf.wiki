@@ -100,3 +100,13 @@ Configuration finished
 ```
 
 Введите, как показано выше, в последней строке введите `Enter`. После чего конфигурация настроена и можно билдить саму библиотеку.
+
+Чтобы сбилдить библиотеку, выполните команду:
+```
+bazel build -c opt --config=android_arm64 //tensorflow/lite:libtensorflowlite.so
+```
+
+Если все прошло успешно, файл библиотеки будет расположен по пути:
+```
+bazel-bin/tensorflow/lite/libtensorflowlite.so
+```
