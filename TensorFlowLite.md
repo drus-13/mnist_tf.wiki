@@ -63,3 +63,40 @@ Please specify optimization flags to use during compilation when bazel option "-
 ```
 Введите, как показано выше, в последней строке введите `Enter`.
 Затем он спросит вас, следует ли настраивать ./WORKSPACE для сборок Android, введите **y**, чтобы добавить конфигурации.
+
+```
+Would you like to interactively configure ./WORKSPACE for Android builds? [y/N]: y
+Searching for NDK and SDK installations.
+
+Please specify the home path of the Android NDK to use. [Default is /Users/andrey/library/Android/Sdk/ndk-bundle]: /Users/andrey/Library/Android/sdk/ndk/21
+
+
+Please specify the (min) Android NDK API level to use. [Available levels: ['16', '17', '18', '19', '21', '22', '23', '24', '26', '27', '28', '29', '30']] [Default is 26]: 
+
+
+Please specify the home path of the Android SDK to use. [Default is /Users/andrey/library/Android/Sdk]: /Users/andrey/Library/Android/sdk/      
+
+
+Please specify the Android SDK API level to use. [Available levels: ['30', '33', '34']] [Default is 34]: 
+
+
+Please specify an Android build tools version to use. [Available versions: ['30.0.2', '33.0.1', '34.0.0']] [Default is 34.0.0]: 
+
+
+Do you wish to build TensorFlow with iOS support? [y/N]: N
+No iOS support will be enabled for TensorFlow.
+
+Preconfigured Bazel build configs. You can use any of the below by adding "--config=<>" to your build command. See .bazelrc for more details.
+	--config=mkl         	# Build with MKL support.
+	--config=mkl_aarch64 	# Build with oneDNN and Compute Library for the Arm Architecture (ACL).
+	--config=monolithic  	# Config for mostly static monolithic build.
+	--config=numa        	# Build with NUMA support.
+	--config=dynamic_kernels	# (Experimental) Build kernels into separate shared objects.
+	--config=v1          	# Build with TensorFlow 1 API instead of TF 2 API.
+Preconfigured Bazel build configs to DISABLE default on features:
+	--config=nogcp       	# Disable GCP support.
+	--config=nonccl      	# Disable NVIDIA NCCL support.
+Configuration finished
+```
+
+Введите, как показано выше, в последней строке введите `Enter`. После чего конфигурация настроена и можно билдить саму библиотеку.
